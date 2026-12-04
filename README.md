@@ -18,7 +18,7 @@ I turn large financial datasets into tested signals and models: alpha research, 
 | [High-frequency trading signals](https://github.com/rezazamani2329/High-Frequency-Finance-MFE) | Tick data, ~4.9M NVDA quote updates a day |
 
 #### 🧰 Toolkit
-- **Programming:** Python (PyTorch, pandas, scikit-learn, statsmodels) · SQL · C++ · MATLAB · Stata · R
+- **Programming:** Python (NumPy, pandas, PyTorch, scikit-learn, statsmodels) · SQL · C++ · MATLAB · Stata · R
 - **Methods:** econometrics & causal inference · time series · fixed income & derivatives · VaR & risk · ML, deep learning, NLP & LLMs
 - **Data:** WRDS/CRSP · Bloomberg · Databento · FRED · Freddie Mac loan-level
 
