@@ -37,6 +37,8 @@ I turn large financial datasets into tested signals and models: alpha research, 
 #### 📚 Background
 BlackRock project · Terasaki Institute (AI/ML) · securitization advisory · Iran Mercantile Exchange · Assistant Professor of Economics: 30+ publications, 40+ theses supervised ([Teaching & dissertations](https://rezazamani2329.github.io/#teaching))
 
+**Quantitative foundations:** B.S. Civil Engineering (University of Tehran) · mathematics: stochastic calculus, linear algebra, differential equations, numerical methods, engineering mathematics · statistics, probability and econometrics · programming: Python, C++, SQL, MATLAB · Berkeley MFE Math & Statistics for Financial Engineers, HKUST Mathematics for Engineers, UIUC C++ Data Structures
+
 **AI training:** Stanford AI Professional Program · MIT Professional Education (Applied Generative AI) · UC Berkeley Professional Certificate in ML & AI
 
 🗣️ English · German · Persian
