@@ -1,6 +1,8 @@
 #### Hi, Hallo, 'سلام' everyone 👋
 #### I am Reza Zamani
 
+🌐 **Website:** [rezazamani2329.github.io](https://rezazamani2329.github.io/) · 📄 [CV](https://rezazamani2329.github.io/Reza_Zamani_CV.pdf) · 📚 [Full CV](https://rezazamani2329.github.io/Reza_Zamani_CV_Full.pdf) · [LinkedIn](https://www.linkedin.com/in/reza-zamani-) · [Google Scholar](https://scholar.google.com/citations?user=PAD64wUAAAAJ&hl=en)
+
 
 
 | Category  | Technologies |
