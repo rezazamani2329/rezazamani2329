@@ -1,4 +1,4 @@
-### Hi, I'm Reza Zamani 👋
+### Hi, Hallo, سلام everyone 👋 I'm Reza Zamani
 **Quantitative researcher · Ph.D. economist · UC Berkeley MFE (Haas)**
 
 I turn large financial datasets into tested signals and models: alpha research, fixed income and mortgage credit, risk, and financial machine learning, always validated out of sample.
@@ -21,6 +21,18 @@ I turn large financial datasets into tested signals and models: alpha research, 
 - **Programming:** Python (PyTorch, pandas, scikit-learn, statsmodels) · SQL · C++ · MATLAB · Stata · R
 - **Methods:** econometrics & causal inference · time series · fixed income & derivatives · VaR & risk · ML, deep learning, NLP & LLMs
 - **Data:** WRDS/CRSP · Bloomberg · Databento · FRED · Freddie Mac loan-level
+
+#### 🧩 Detailed skills
+| Category  | Technologies |
+| :---   | :---   |
+|Programming Languages \& Software | Python, SQL, Stata, EViews, C++, Tableau, Latex, Office  |
+|Tools \& frameworks  | Numpy, Pandas, Scikit-learn, Tensorflow, Surprise, Keras, Scalar, PyTorch, SciPy, Spark, NLTK, Open AI, Matplotlib, Seaborn, Plotly, Statsmodels |
+| AI/Machine Learning | Supervised Learning (Linear, Lasso, Ridge and Polynomial Regression, Logistic Regression, SVM, Decision Tree, Naive Bayes, KNN); Unsupervised Learning (K-means, DBSCAN, PCA); Neural Networks \& Deep Learning (RNN, CNN, MLP, LSTM, GANs,Transformers, Autoencoders, and Diffusion), image processing, computer vision; Ensemble Learning (Bootstrapping, Random Forest, Voting classifier, bagging, XGBoost, GradientBoost, LightGBM, AdaBoost, Stacking); Natural Language Processing (NLP), text classification, LLM, Model tuning and evaluation  |
+|Preprocessing, visualization and Data Analysis | Data Extraction, Visualization, Transformation, Imputation, Centering, Scaling, Labeling,  Feature Engineering, Feature Permutation, SHAP |
+|Causal Inference, counterfactual and policy analysis| Difference-in-Differences, Synthetic Control Methods (SCM), Instrumental Variables, A/B test|
+|Time Series| Dynamic Linear Regression Models (ARDL, AR, MA, ARMA, ARIMA), Dynamic Skedastic \& Correlation Models (ARCH, GARCH, EGARCH, Variance Targeting), Multivariate Time Series (VAR, ECM, VECM, Granger Causality, Regime Switching Models), Panel data|
+|Financial Engineering| Quantitative Research , Quantitative Trading , Investment , Derivatives , Portfolio Management , Option Pricing, Commodities |
+| Economics  | Macroeconomics, Fiscal and Monetary Policies, Financial Economics|
 
 #### 📚 Background
 BlackRock project · Terasaki Institute (AI/ML) · securitization advisory · Iran Mercantile Exchange · Assistant Professor of Economics: 30+ publications, 40+ theses supervised ([Teaching & dissertations](https://rezazamani2329.github.io/#teaching))
