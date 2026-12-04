@@ -1,4 +1,4 @@
-### Hi, Hallo, سلام everyone 👋 I'm Reza Zamani
+### Hi, I'm Reza Zamani 👋
 **Quantitative Researcher · UC Berkeley MFE · Ph.D. Economics · Former Assistant Professor · Stanford & MIT AI · Data Scientist (AI/ML)**
 
 I turn large financial datasets into tested signals and models: alpha research, fixed income and mortgage credit, risk, and financial machine learning, always validated out of sample.
@@ -38,5 +38,7 @@ I turn large financial datasets into tested signals and models: alpha research, 
 BlackRock project · Terasaki Institute (AI/ML) · securitization advisory · Iran Mercantile Exchange · Assistant Professor of Economics: 30+ publications, 40+ theses supervised ([Teaching & dissertations](https://rezazamani2329.github.io/#teaching))
 
 **AI training:** Stanford AI Professional Program · MIT Professional Education (Applied Generative AI) · UC Berkeley Professional Certificate in ML & AI
+
+🗣️ English · German · Persian
 
 📫 rezazamani@berkeley.edu
